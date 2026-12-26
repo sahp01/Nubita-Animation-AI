@@ -4,3 +4,7 @@ local.properties
 *.iml
 __pycache__/
 nubita_data/
+
+# Copias de seguridad locales
+*.backup
+*.clean
